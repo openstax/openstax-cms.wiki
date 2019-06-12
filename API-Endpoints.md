@@ -55,6 +55,8 @@ Returns the list of all available feature flags.
 ### [GET] /apps/cms/api/flags?flag=`<flag-name>`
 Returns the conditions for the given flag.
 
+***
+
 The following are convenience endpoints. They all make use of Wagtail API v2 endpoints at `/apps/cms/api/v2/pages/[id]` with parameters.
 
 ### [GET] /apps/cms/api/books
