@@ -1,0 +1,1 @@
+For some OpenStax services, we need to hide some information when an API endpoint is used. For example, we want to hide faculty resources when a non-faculty person views a book on our website.
