@@ -1,7 +1,7 @@
 # Partner Reviews
 Partner reviews are entered on the frontend through the Partner Marketplace. 
 
-SF documentation for this ([LINK](https://docs.google.com/document/d/1ySDWsMtZ9x4fEzPfG5NEpLkUbxU2kn_pAZCcoQ3-0yI/edit#)LINK) 
+SF documentation for this ([LINK](https://docs.google.com/document/d/1ySDWsMtZ9x4fEzPfG5NEpLkUbxU2kn_pAZCcoQ3-0yI/edit#)) 
 
 ## Review States
 
