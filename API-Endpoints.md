@@ -55,6 +55,12 @@ Returns the list of all available feature flags.
 ### [GET] /apps/cms/api/flags?flag=`<flag-name>`
 Returns the conditions for the given flag.
 
+### [GET] /apps/cms/api/donations/donation-popup
+Returns data for donation popup. Includes flag to hide the popup
+
+### [POST] /apps/cms/api/donations/thankyounote/
+Creates thank you note entry
+
 ***
 
 The following are convenience endpoints. They all make use of Wagtail API v2 endpoints at `/apps/cms/api/v2/pages/[id]` with parameters.
