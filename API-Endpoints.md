@@ -61,6 +61,9 @@ Returns data for donation popup. Includes flag to hide the popup
 ### [POST] /apps/cms/api/donations/thankyounote/
 Creates thank you note entry
 
+### [GET] /apps/cms/api/salesforce/partners/
+Returns list of all partners
+
 ***
 
 The following are convenience endpoints. They all make use of Wagtail API v2 endpoints at `/apps/cms/api/v2/pages/[id]` with parameters.
