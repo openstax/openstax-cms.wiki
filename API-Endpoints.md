@@ -59,7 +59,7 @@ Returns the conditions for the given flag.
 Returns data for donation popup. Includes flag to hide the popup
 
 ### [POST] /apps/cms/api/donations/thankyounote/
-Creates thank you note entry
+Creates thank you note entry. Example payload (user_info can be blank): `{"thank_you_note":"OpenStax is the best! Loved not paying for a book","user_info": "Jessica HCC"}`
 
 ### [GET] /apps/cms/api/salesforce/partners/
 Returns list of all partners
