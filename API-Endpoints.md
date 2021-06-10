@@ -55,11 +55,11 @@ Returns the list of all available feature flags.
 ### [GET] /apps/cms/api/flags?flag=`<flag-name>`
 Returns the conditions for the given flag.
 
-### [GET] /apps/cms/api/donations/donation-popup
+### [GET] /apps/cms/api/donations/donation-popup/
 Returns data for donation popup. Includes flag to hide the popup
 
 ### [POST] /apps/cms/api/donations/thankyounote/
-Creates thank you note entry. Example payload (user_info can be blank): `{"thank_you_note":"OpenStax is the best! Loved not paying for a book","user_info": "Jessica HCC"}`
+Creates thank you note entry. Example payload (user information can be blank): `{"thank_you_note":"OpenStax is the best! Loved not paying for a book", "last_name": "Drew", "first_name": "Jessica", "institution": "Rice University"}`
 
 ### [GET] /apps/cms/api/salesforce/partners/
 Returns list of all partners
