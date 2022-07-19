@@ -84,6 +84,24 @@ Returns data for fundraiser. Sample Json
 ### [GET] /apps/cms/api/salesforce/partners/
 Returns list of all partners
 
+### [GET] /apps/cms/api/snippets/givebanner/
+Returns Give Banner Json
+
+### [GET] /apps/cms/api/give-today
+Returns Give Today Json
+
+### [GET] /apps/cms/api/webinars
+Returns list of Webinars
+
+### [GET] /apps/cms/api/webinars/?subject=Math
+Returns list of Webinars filtered by Subject
+
+### [GET] /apps/cms/api/snippets/`<snippet name>`
+Returns list of snippets by name
+
+### [GET] /apps/cms/api/v2/pages/form-headings
+Returns form headings for adoption and interest forms
+
 ***
 
 The following are convenience endpoints. They all make use of Wagtail API v2 endpoints at `/apps/cms/api/v2/pages/[id]` with parameters.
